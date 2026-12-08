@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/himanshu00-stack/module_6_part3gitops.git
+    repoURL: https://github.com/himanshu00-stack/module6_part3_gitops.git
     targetRevision: main
     path: k8s
     directory:

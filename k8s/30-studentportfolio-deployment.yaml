@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: studentportfolio
-          image: ghcr.io/himanshu00-stack/module_6_part3-studentportfolio:latest
+          image: ghcr.io/himanshu00-stack/module6_part3_devops-studentportfolio:latest
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
